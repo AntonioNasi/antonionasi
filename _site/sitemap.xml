@@ -242,6 +242,9 @@
 <loc>http://localhost:4000/</loc>
 </url>
 <url>
+<loc>http://localhost:4000/palestra/</loc>
+</url>
+<url>
 <loc>http://localhost:4000/pesquisa/</loc>
 </url>
 <url>
