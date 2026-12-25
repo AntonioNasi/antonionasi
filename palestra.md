@@ -42,7 +42,7 @@ permalink: /palestra/
                         <span>60m • 90m</span>
                     </div>
                 </div>
-                <a class="btnZap" href="#">Mais informações</a>
+                <a class="btnZap" href="https://wa.me/5585992829255" target="_blank">Mais informações</a>
             </div>
             <div class="temaItem">
                 <div class="temaItemImg">
@@ -60,7 +60,7 @@ permalink: /palestra/
                         <span>60m • 90m</span>
                     </div>
                 </div>
-                <a class="btnZap" href="#">Mais informações</a>
+                <a class="btnZap" href="https://wa.me/5585992829255" target="_blank">Mais informações</a>
             </div>
             <div class="temaItem">
                 <div class="temaItemImg">
@@ -78,7 +78,7 @@ permalink: /palestra/
                         <span>60m • 90m</span>
                     </div>
                 </div>
-                <a class="btnZap" href="#">Mais informações</a>
+                <a class="btnZap" href="https://wa.me/5585992829255" target="_blank">Mais informações</a>
             </div>
             <div class="temaItem">
                 <div class="temaItemImg">
@@ -96,7 +96,7 @@ permalink: /palestra/
                         <span>60m • 90m</span>
                     </div>
                 </div>
-                <a class="btnZap" href="#">Mais informações</a>
+                <a class="btnZap" href="https://wa.me/5585992829255" target="_blank">Mais informações</a>
             </div>
             <div class="temaItem">
                 <div class="temaItemImg">
@@ -114,7 +114,7 @@ permalink: /palestra/
                         <span>60m • 90m</span>
                     </div>
                 </div>
-                <a class="btnZap" href="#">Mais informações</a>
+                <a class="btnZap" href="https://wa.me/5585992829255" target="_blank">Mais informações</a>
             </div>
             <div class="temaItem">
                 <div class="temaItemImg">
@@ -132,7 +132,7 @@ permalink: /palestra/
                         <span>60m • 90m</span>
                     </div>
                 </div>
-                <a class="btnZap" href="#">Mais informações</a>
+                <a class="btnZap" href="https://wa.me/5585992829255" target="_blank">Mais informações</a>
             </div>
             <div class="temaItem">
                 <div class="temaItemImg">
@@ -150,7 +150,7 @@ permalink: /palestra/
                         <span>60m • 90m</span>
                     </div>
                 </div>
-                <a class="btnZap" href="#">Mais informações</a>
+                <a class="btnZap" href="https://wa.me/5585992829255" target="_blank">Mais informações</a>
             </div>
             <div class="temaItem">
                 <div class="temaItemImg">
@@ -168,7 +168,7 @@ permalink: /palestra/
                         <span>60m • 90m</span>
                     </div>
                 </div>
-                <a class="btnZap" href="#">Mais informações</a>
+                <a class="btnZap" href="https://wa.me/5585992829255" target="_blank">Mais informações</a>
             </div>
             <div class="temaItem">
                 <div class="temaItemImg">
@@ -186,7 +186,7 @@ permalink: /palestra/
                         <span>60m • 90m</span>
                     </div>
                 </div>
-                <a class="btnZap" href="#">Mais informações</a>
+                <a class="btnZap" href="https://wa.me/5585992829255" target="_blank">Mais informações</a>
             </div>
         </div>
 </div>
