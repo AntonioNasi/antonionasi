@@ -1,0 +1,73 @@
+<!-- _includes/modal.html -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+        <button class="modal-close" id="closeModalBtn" aria-label="Fechar modal">&times;</button>
+        <h2 id="modalTitle">Palestra sobre aprovação automática</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH5vEknqquoe2OM8ZNALMLhDF_JFfge3cKCQJP36_ReK6Zu8kVW3WAjlE&s=10">
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-file-lines"></i>
+            <h3>Sinopse</h3>
+        </div>
+        <p>Trata sobre a "aprovação automática" e a progressão continuada a partir da legislação educacional, diferenciando os conceitos e explicando os fundamentos psicológicos e psicopedagógicos que levaram o Brasil a adotar a aprovação parcial e a avaliação por ciclos; Dialoga com as dificuldades reais do cotidiano escolar, distinguindo falhas de concepção de falhas de implementação além de situar o debate político atual. A palestra é totalmente adaptada para seu evento.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-people-group"></i>
+            <h3>Público</h3>
+        </div>
+        <p>O conteúdo da palestra é direcionado especialmente para <strong>professores e gestores</strong>, podendo ser extendida para pais e responsáveis.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-hourglass-half"></i>
+            <h3>Duração</h3>
+        </div>
+        <p>São duas opções, <strong> 60 minutos e 90 minutos</strong>, podendo ser perfeitamente encaixada no evento da sua escola ou da sua secretaria de educação.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-icons"></i>
+            <h3>Formato</h3>
+        </div>
+        <p>A palestra pode ser <strong>online ou presencial</strong>, dependendo da necessidade do seu evento.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-coins"></i>
+            <h3>Investimento</h3>
+        </div>
+        <p>A partir de <strong>R$ 300,00</strong>, dependendo do público, local, duração, formato e data.</p>
+        <div class="modal-actions">
+            <a class="btn-cancel" id="cancelBtn" href="https://forms.gle/y2JpRe99UAkzip7w9" target="_blank">Solicite uma proposta</a>
+            <a class="btn-confirm" id="confirmBtn" href="https://wa.me/5585992829255" target="_blank">Pergunte no Whatsapp</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const modalOverlay = document.getElementById('modalOverlay');
+        const closeBtn = document.getElementById('closeModalBtn');
+        const cancelBtn = document.getElementById('cancelBtn');
+        const confirmBtn = document.getElementById('confirmBtn');
+
+        // Se o modal não existir nesta página, para aqui
+        if (!modalOverlay) return;
+
+        window.openModal = function() {
+            modalOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            closeBtn.focus();
+        };
+
+        window.closeModal = function() {
+            modalOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+        };
+
+        if (closeBtn) closeBtn.addEventListener('click', window.closeModal);
+        if (cancelBtn) cancelBtn.addEventListener('click', window.closeModal);
+
+        modalOverlay.addEventListener('click', function(e) {
+            if (e.target === modalOverlay) window.closeModal();
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && modalOverlay.classList.contains('active')) {
+                window.closeModal();
+            }
+        });
+    });
+</script>

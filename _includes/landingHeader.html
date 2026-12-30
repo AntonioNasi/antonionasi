@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <header class="site-header">
+    <!--
+    <h1><a href="/">{{ site.title }}</a></h1>
+    -->
+
+    
+
+    <div class="container-nav">
+
+      <div class="titulo-site">
+        <h1>Prof Antonio Nasi</h1>
+        <p>Palestras e consultoria</p>
+      </div>
+
+      <nav class="large-menu">
+        <ul>
+          <li><a href="{{ '/' | relative_url }}">Início</a></li>
+          <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
+          <li><a href="{{ '/publicados/' | relative_url }}">Publicações</a></li>
+          <li><a href="{{ '/videos/' | relative_url }}">Vídeos</a></li>
+          <li><a href="{{ '/atividades/' | relative_url }}">Grupos</a></li>
+          <li><a href="{{ '/em-construcao/' | relative_url }}">Downloads</a></li>
+          <li><a href="{{ '/pesquisa/' | relative_url }}">Pesquisa</a></li>
+          <li><a id="palestra" href="{{ '/palestra/' | relative_url }}">Palestras</a></li>
+        </ul>
+      </nav>
+
+      <div class="cx-menu-mobile">
+
+        <div class="titulo-site-mobile">
+          <h1>Antonio Nasi</h1>
+          <p>A religião sob o materialismo histórico-dialético</p>
+        </div>
+
+        <nav class="mobile-nav">
+
+          <details>
+            <summary>Menu</summary>
+            <ul>
+              <li><a href="{{ '/' | relative_url }}">Início</a></li>
+              <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
+              <li><a href="{{ '/publicados/' | relative_url }}">Publicações</a></li>
+              <li><a href="{{ '/videos/' | relative_url }}">Vídeos</a></li>
+              <li><a href="{{ '/atividades/' | relative_url }}">Grupos</a></li>
+              <li><a href="{{ '/em-construcao/' | relative_url }}">Downloads</a></li>
+              <li><a href="{{ '/pesquisa/' | relative_url }}">Pesquisa</a></li>
+              <li><a id="palestra" href="{{ '/palestra/' | relative_url }}">Palestras</a></li>
+            </ul>
+          </details>
+  
+        </nav>
+      </div>
+
+    </div>
+
+    <!---
+    <div class="slider-wrapper">
+      <div class="slider" id="featuredSlider">
+        {% for post in site.posts %}
+        {% if post.featured %}
+        <article class="slide">
+          <a href="{{ post.url }}" class="slide-link">
+
+            <div class="slide-media">
+              {% if post.image %}
+                <img src="{{ post.image }}" alt="{{ post.title }}" loading="lazy">
+              {% endif %}
+
+              <div class="slide-overlay">
+                <h3>{{ post.title }}</h3>
+              </div>
+            </div>
+
+          </a>
+        </article>
+        {% endif %}
+        {% endfor %}
+      </div>
+
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+
+    <script src="../assets/js/slider.js"></script>
+
+    <div class="gradiente"></div>
+    -->
+
+    <div class="landingCapa">
+      <div class="gdtLandCapa">
+        <div class="txtLandCapa">
+          <h1>Palestras, conferências e consultoria</h1>
+          <p>Conteúdo adaptado e focado em redes públicas de ensino</p>
+          <a>Solicitar proposta</a>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+  
+  
+</body>
+</html>

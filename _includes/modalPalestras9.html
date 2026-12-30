@@ -1,0 +1,73 @@
+<!-- _includes/modal.html -->
+<div class="modal-overlay" id="modalOverlay9" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+        <button class="modal-close" id="closeModalBtn9" aria-label="Fechar modal">&times;</button>
+        <h2 id="modalTitle">Palestra sobre gestão democrática</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYX-OsEoAB9_aJXhxK3ReRShISlWsb-rdZu_3SDOa67k75agLDsLoC_t06&s=10">
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-file-lines"></i>
+            <h3>Sinopse</h3>
+        </div>
+        <p>Trata sobre gestão democrática escolar a partir do arcabouço jurídico brasileiro, especialmente a LDB/1996; discutindo as tensões contemporâneas entre a lógica gerencialista (pressão por metas, avaliações externas e centralização decisória) e a efetiva participação da comunidade escolar; aborda os dilemas atuais da gestão democrática: participação da família, esvaziamento dos conselhos escolares. A palestra sempre é adaptada de acordo com as necessidades do seu evento.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-people-group"></i>
+            <h3>Público</h3>
+        </div>
+        <p>O conteúdo da palestra é direcionado especialmente para <strong>gestores</strong>, podendo ser extendida para técnicos de SME.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-hourglass-half"></i>
+            <h3>Duração</h3>
+        </div>
+        <p>São duas opções, <strong> 60 minutos e 90 minutos</strong>, podendo ser perfeitamente encaixada no evento da sua escola ou da sua secretaria de educação.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-icons"></i>
+            <h3>Formato</h3>
+        </div>
+        <p>A palestra pode ser <strong>online ou presencial</strong>, dependendo da necessidade do seu evento.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-coins"></i>
+            <h3>Investimento</h3>
+        </div>
+        <p>A partir de <strong>R$ 300,00</strong>, dependendo do público, local, duração, formato e data.</p>
+        <div class="modal-actions">
+            <a class="btn-cancel" id="cancelBtn9" href="https://forms.gle/y2JpRe99UAkzip7w9" target="_blank">Solicite uma proposta</a>
+            <a class="btn-confirm" id="confirmBtn9" href="https://wa.me/5585992829255" target="_blank">Pergunte no Whatsapp</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const modalOverlay9 = document.getElementById('modalOverlay9');
+        const closeBtn9 = document.getElementById('closeModalBtn9');
+        const cancelBtn9 = document.getElementById('cancelBtn9');
+        const confirmBtn9 = document.getElementById('confirmBtn9');
+
+        // Se o modal não existir nesta página, para aqui
+        if (!modalOverlay9) return;
+
+        window.openModal9 = function() {
+            modalOverlay9.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            closeBtn9.focus();
+        };
+
+        window.closeModal9 = function() {
+            modalOverlay9.classList.remove('active');
+            document.body.style.overflow = '';
+        };
+
+        if (closeBtn9) closeBtn9.addEventListener('click', window.closeModal9);
+        if (cancelBtn9) cancelBtn9.addEventListener('click', window.closeModal9);
+
+        modalOverlay9.addEventListener('click', function(e) {
+            if (e.target === modalOverlay9) window.closeModal9();
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && modalOverlay9.classList.contains('active')) {
+                window.closeModal9();
+            }
+        });
+    });
+</script>

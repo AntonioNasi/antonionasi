@@ -1,0 +1,73 @@
+<!-- _includes/modal.html -->
+<div class="modal-overlay" id="modalOverlay8" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+        <button class="modal-close" id="closeModalBtn8" aria-label="Fechar modal">&times;</button>
+        <h2 id="modalTitle">Palestra sobre valorização docente</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThn1zanJ2oj5Hb_4ocn4j3hAwpsAe_a594E6XzFibZaw&s=10">
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-file-lines"></i>
+            <h3>Sinopse</h3>
+        </div>
+        <p class="modal-p">Trata sobre a valorização da profissão docente a partir dos dispositivos legais, das políticas públicas, considerando os diversos cenários estaduais e municipais; Contextualiza com o adoecimento mental docente e o crescimento do desprestígio pela profissão nos últimos anos; aborda sobre o possível apagão docente e a insegurança dos professores nos dias atuais apontando possíveis caminhos para o futuro. A palestra sempre é adaptada para o seu evento.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-people-group"></i>
+            <h3>Público</h3>
+        </div>
+        <p class="modal-p">O conteúdo da palestra é direcionado especialmente para <strong>professores</strong>, podendo ser extendida para gestores e técnicos de SME.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-hourglass-half"></i>
+            <h3>Duração</h3>
+        </div>
+        <p class="modal-p">São duas opções, <strong> 60 minutos e 90 minutos</strong>, podendo ser perfeitamente encaixada no evento da sua escola ou da sua secretaria de educação.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-icons"></i>
+            <h3>Formato</h3>
+        </div>
+        <p class="modal-p">A palestra pode ser <strong>online ou presencial</strong>, dependendo da necessidade do seu evento.</p>
+        <div class="subtitle-into-modal">
+            <i class="fa-solid fa-coins"></i>
+            <h3>Investimento</h3>
+        </div>
+        <p class="modal-p">A partir de <strong>R$ 300,00</strong>, dependendo do público, local, duração, formato e data.</p>
+        <div class="modal-actions">
+            <a class="btn-cancel" id="cancelBtn8" href="https://forms.gle/y2JpRe99UAkzip7w9" target="_blank">Solicite uma proposta</a>
+            <a class="btn-confirm" id="confirmBtn8" href="https://wa.me/5585992829255" target="_blank">Pergunte no Whatsapp</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const modalOverlay8 = document.getElementById('modalOverlay8');
+        const closeBtn8 = document.getElementById('closeModalBtn8');
+        const cancelBtn8 = document.getElementById('cancelBtn8');
+        const confirmBtn8 = document.getElementById('confirmBtn8');
+
+        // Se o modal não existir nesta página, para aqui
+        if (!modalOverlay8) return;
+
+        window.openModal8 = function() {
+            modalOverlay8.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            closeBtn8.focus();
+        };
+
+        window.closeModal8 = function() {
+            modalOverlay8.classList.remove('active');
+            document.body.style.overflow = '';
+        };
+
+        if (closeBtn8) closeBtn8.addEventListener('click', window.closeModal8);
+        if (cancelBtn8) cancelBtn8.addEventListener('click', window.closeModal8);
+
+        modalOverlay8.addEventListener('click', function(e) {
+            if (e.target === modalOverlay8) window.closeModal8();
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && modalOverlay8.classList.contains('active')) {
+                window.closeModal8();
+            }
+        });
+    });
+</script>
